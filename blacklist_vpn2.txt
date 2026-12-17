@@ -1,5 +1,5 @@
 # profile-title: 🏴VPN #2 (SS+OTHER)
-# last-update: 17.12.16
+# last-update: 17.12.20
 # count: 198
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#🇦🇹 🏳️ WLUnlocker Австрия | #1
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#🇸🇪 🏳️ WLUnlocker Швеция | #2
@@ -194,7 +194,7 @@ hysteria2://cd74c0a406664a5bc0bac098220a2468@ee2.sferavpn.pro:443?obfs-password=
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#🇺🇸 🏳️ WLUnlocker США | #191
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#🇺🇸 🏳️ WLUnlocker США | #192
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net&alpn=h3#🇺🇸 🏳️ WLUnlocker США | #193
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?insecure=1&sni=zaobasg.890718.xyz#🇸🇬 🏳️ WLUnlocker Сингапур | #194
+hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?sni=zaobasg.890718.xyz#🇸🇬 🏳️ WLUnlocker Сингапур | #194
 hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435?insecure=1&sni=zaobasg.890718.xyz%2Csg#🇸🇬 🏳️ WLUnlocker Сингапур | #195
 hysteria2://dongtaiwang.com@198.247.124.187:23456?sni=www.bing.com&insecure=1#🇺🇸 🏳️ WLUnlocker США | #196
 hysteria2://dongtaiwang.com@62.210.124.146:22000?insecure=1&sni=www.microsoft.com#🇫🇷 🏳️ WLUnlocker Франция | #197
