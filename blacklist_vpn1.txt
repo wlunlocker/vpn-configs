@@ -1,5 +1,5 @@
 # profile-title: 🏴VPN #1 (VLESS)
-# last-update: 17.12.17
+# last-update: 17.12.21
 # count: 114
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.124:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇫🇷 🏴 WLUnlocker Франция | #1
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.204.147.124:52014?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome#🇫🇷 🏴 WLUnlocker Франция | #2
