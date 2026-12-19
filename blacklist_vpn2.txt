@@ -1,5 +1,5 @@
 # profile-title: 🏴VPN #2 (SS+OTHER)
-# last-update: 19.12.18
+# last-update: 19.12.21
 # count: 200
 hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#🇩🇪 🏳️ WLUnlocker Германия | #1
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#🇳🇱 🏳️ WLUnlocker Нидерланды | #2
