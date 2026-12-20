@@ -1,5 +1,5 @@
 # profile-title: 🏴VPN #1 (VLESS)
-# last-update: 19.12.22
+# last-update: 20.12.01
 # count: 108
 vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?encryption=none&security=tls&sni=d1qgbph83a8fw2.cloudfront.net&type=ws&host=d1qgbph83a8fw2.cloudfront.net&path=%2F&insecure=0#🇺🇸 🏴 WLUnlocker США | #1
 vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@199.34.228.50:443?security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&type=ws&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea&ed=2560#🇨🇦 🏴 WLUnlocker Канада | #2
