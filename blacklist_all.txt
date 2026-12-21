@@ -1,6 +1,6 @@
 # profile-title: 🌐🏴VPN - ВСЕ СЕРВЕРА
 # profile-update-interval: 1
-# last-update: 21.12.14
+# last-update: 21.12.22
 # кол-во: 895
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.131.65.250:443?security=reality&encryption=none&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=modx-au.bachidze.com#🇦🇺 🏴 WLUnlocker Австралия | #1
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@modx-au.bachidze.com:443?security=reality&encryption=none&pbk=EVmZyqEbtEI8d93h1MkFjNVj-DVZRATr9C1Dh1OODmE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=modx-au.bachidze.com#🇦🇺 🏴 WLUnlocker Австралия | #2
