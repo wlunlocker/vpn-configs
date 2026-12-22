@@ -1,5 +1,5 @@
 # profile-title: 🏴VPN #2 (SS+OTHER)
-# last-update: 21.12.23
+# last-update: 22.12.05
 # count: 200
 hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@dehys.federal-usa.com:8443?security=tls&alpn=h3&insecure=0&sni=dehys.federal-usa.com#🇺🇸 🏳️ WLUnlocker США | #1
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#🇳🇱 🏳️ WLUnlocker Нидерланды | #2
