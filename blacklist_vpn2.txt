@@ -1,10 +1,10 @@
 # profile-title: 🏴VPN #2 (SS+OTHER)
-# last-update: 22.12.20
+# last-update: 23.12.00
 # count: 200
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206TXpCa09XRmpOR0V5TkdRMU16SmlOZz09Ok5UTXdZalpqWkdZdE5HVXlNUzAwTVE9PQ@v75.zongse001.top:48037?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Daws.amazon.com#🇩🇪 🏳️ WLUnlocker Германия | #1
-hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005?sni=daa92e0e9a3f276b529e6a07.excloud.fun&fp=chrome&alpn=h3#🇨🇭 🏳️ WLUnlocker Швейцария | #2
+hysteria2://a2685b4e2d5255fa9e0badc996ec8fbc@5.187.3.230:8443/?sni=de1.allgoodvpn.su#🇩🇪 🏳️ WLUnlocker Германия | #2
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@48.103.175.134:25002?sni=dad711b3142c029c8dafed1a.excloud.fun&alpn=h3#🇺🇸 🏳️ WLUnlocker США | #3
-hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?sni=dad711b3142c029c8dafed1a.excloud.fun&fp=chrome#🇺🇸 🏳️ WLUnlocker США | #4
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&sni=dad711b3142c029c8dafed1a.excloud.fun#🇺🇸 🏳️ WLUnlocker США | #4
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?sni=dad711b3142c029c8dafed1a.excloud.fun&fp=chrome&alpn=h3#🇺🇸 🏳️ WLUnlocker США | #5
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#🇳🇱 🏳️ WLUnlocker Нидерланды | #6
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#🇵🇱 🏳️ WLUnlocker Польша | #7
