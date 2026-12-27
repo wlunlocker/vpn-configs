@@ -1,8 +1,8 @@
 # profile-title: 🏴VPN #2 (SS+OTHER)
-# last-update: 26.12.20
+# last-update: 27.12.00
 # count: 200
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#🇨🇦 🏳️ WLUnlocker Канада | #1
-hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435/?sni=maps.google.com&insecure=1#🇸🇬 🏳️ WLUnlocker Сингапур | #2
+hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733/?sni=maps.google.com&insecure=1#🇸🇪 🏳️ WLUnlocker Швеция | #1
+hysteria2://3b798d23-09bc-4f07-8029-9aa7aca6adf7@45.88.176.116:40448?sni=nl.originpull.com#🇳🇱 🏳️ WLUnlocker Нидерланды | #2
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#🇳🇱 🏳️ WLUnlocker Нидерланды | #3
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#🇵🇱 🏳️ WLUnlocker Польша | #4
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158&alpn=h3#🇵🇱 🏳️ WLUnlocker Польша | #5
